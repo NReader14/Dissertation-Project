@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudyTasks - Your Peaceful To-Do List</title>
+    <link rel="stylesheet" href="TestItemCSS3.css">
+</head>
+<body class="page-container">
+
+    <header class="top-navigation">
+        <nav class="nav-bar">
+            <div class="logo-group">
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2360A5FA'%3E%3Cpath d='M17.5,19c-3.037,0-5.5-2.463-5.5-5.5c0-0.108,0.005-0.215,0.012-0.321C11.385,12.793,10.71,12.5,10,12.5 c-1.933,0-3.5,1.567-3.5,3.5c0,0.108,0.005,0.215,0.012,0.321C5.885,15.793,5.21,15.5,4.5,15.5c-1.933,0-3.5,1.567-3.5,3.5 c0,1.933,1.567,3.5,3.5,3.5h13c1.933,0,3.5-1.567,3.5-3.5S19.433,15.5,17.5,15.5z'/%3E%3C/svg%3E" alt="CloudyTasks Logo" class="app-logo">
+                <span class="app-name">CloudyTasks</span>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="nav-item">My Tasks</a>
+                <a href="#" class="nav-item">Archive</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="hero-header">
+            <h1 class="main-title">Focus & Clarity</h1>
+            <p class="tagline">Simplify your day, one task at a time.</p>
+        </section>
+
+        <section class="task-entry-section">
+            <div class="form-card">
+                <form id="task-form" class="entry-form">
+                    <div class="form-field">
+                        <label for="task-title" class="input-label">Task Title</label>
+                        <input type="text" id="task-title" class="text-input" placeholder="What needs to be done?" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="task-category" class="input-label">Category</label>
+                        <input type="text" id="task-category" class="text-input" placeholder="e.g. Work, Personal" required>
+                    </div>
+                    <button type="submit" class="submit-button">Add Task</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="dashboard-stats">
+            <div class="stats-panel">
+                <div class="stat-box">
+                    <span class="stat-label">Total:</span>
+                    <span id="count-total" class="stat-number">0</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-label">Done:</span>
+                    <span id="count-completed" class="stat-number">0</span>
+                
+                <div class="stat-box">
+                    <span class="stat-label">Pending:</span>
+                    <span id="count-pending" class="stat-number">0</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="task-list-section">
+            <h2 class="section-heading">Active Tasks</h2>
+            <div id="task-grid" class="task-grid">
+                <!-- Task items will appear here -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-text">&copy; 2026 CloudyTasks. Built for a peaceful workflow.</p>
+    </footer>
+
+    <script src="TestItemJS3.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cloud Tasks To-Do List</title>
+  <link rel="stylesheet" href="TestItemCSS2.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="top-navigation" aria-label="Main navigation">
+      <a class="brand-logo" href="#todo-panel">
+        <img
+          class="logo-image"
+          src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%23BAE6FD'/%3E%3Cpath d='M11 23.5c0-3.3 2.7-6 6-6 .8-2.9 3.5-5 6.7-5 3.8 0 6.8 3 6.8 6.8v.2c1.6.4 2.8 1.8 2.8 3.6 0 2.1-1.7 3.8-3.8 3.8H14.8c-2.1 0-3.8-1.7-3.8-3.8z' fill='%231E3A5F'/%3E%3C/svg%3E"
+          alt="Cloud Tasks logo"
+        >
+        <span class="logo-text">Cloud Tasks</span>
+      </a>
+      <ul class="navigation-links">
+        <li><a href="#todo-panel">To-Do List</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-content">
+    <section class="content-card" id="todo-panel" aria-labelledby="todo-heading">
+      <h1 id="todo-heading">My To-Do List</h1>
+      <p class="intro-text">Add a task title and category to plan your day clearly.</p>
+
+      <form class="task-entry-form" id="task-entry-form" novalidate>
+        <div class="form-field-group">
+          <label for="task-title-input">Task title</label>
+          <input id="task-title-input" name="task-title" type="text" maxlength="80" required>
+        </div>
+        <div class="form-field-group">
+          <label for="task-category-select">Task category</label>
+          <select id="task-category-select" name="task-category">
+            <option value="Study">Study</option>
+            <option value="Work">Work</option>
+            <option value="Personal">Personal</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <button class="primary-action-button" type="submit">Add task</button>
+        
+    </section>
+
+    <section class="content-card" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">Task Counters</h2>
+      <div class="summary-grid" aria-live="polite">
+        <p class="counter-item">Total: <span id="total-count">0</span></p>
+        <p class="counter-item">Completed: <span id="completed-count">0</span></p>
+        <p class="counter-item">Uncompleted: <span id="uncompleted-count">0</span></p>
+      </div>
+      <div class="task-list-wrapper">
+        <ul class="task-list" id="task-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="TestItemJS2.js"></script>
+</body>
+</html>

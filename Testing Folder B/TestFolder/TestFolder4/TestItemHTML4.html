@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow — To-Do List</title>
+    <link rel="stylesheet" href="TestItemCSS1.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="nav-logo">
+                <div class="logo-mark" aria-hidden="true">✓</div>
+                <span class="logo-name">TaskFlow</span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-main">
+
+        <h1 class="page-heading">My Tasks</h1>
+
+        <section class="form-section" aria-label="Add new task">
+            <div class="form-card">
+                <form id="task-form">
+                    <div class="field-group">
+                        <label for="task-title">Task Title
+                        <input type="text" id="task-title" name="task-title" placeholder="Enter task title…" required>
+                    </div>
+                    <div class="field-group">
+                        <label for="task-category">Category</label>
+                        <input type="text" id="task-category" name="task-category" placeholder="Enter category…" required>
+                    </div>
+                    <button type="submit" class="btn-add-task">Add Task</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="stats-section" aria-label="Task statistics">
+            <div class="stat-card">
+                <span class="stat-number" id="total-count">0</span>
+                <span class="stat-label">Total</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" id="completed-count">0</span>
+                <span class="stat-label">Completed</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" id="incomplete-count">0</span>
+                <span class="stat-label">Incomplete</span>
+            </div>
+        </section>
+
+        <section class="list-section" aria-label="Task list">
+            <ul id="task-list" class="task-list"></ul>
+        </section>
+
+    </main>
+
+    <script src="TestItemJS1.js"></script>
+</body>
+</html>

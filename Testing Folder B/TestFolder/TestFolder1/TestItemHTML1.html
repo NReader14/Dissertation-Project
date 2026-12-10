@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="TestItemCSS1.css">
+    <title>To-do list</title>
+</head>
+<body>
+    <main>
+        <!-- Top Bar -->
+        <nav>
+            <ul id="top-nav">
+            <li class="nav-item">☁️TaskCloud</li>
+            </ul>
+        </nav>
+
+        <!-- Task Title -->
+        <section class="main-content">
+            <div id="title-content">
+                <h1 id="title">Task List</h1>
+                <p id="under-title">Your daily reminder to keep you on track</p>
+            </div>
+        </section>
+
+        <!-- Task Adding Form -->
+        <section class="main-content">
+            <h2>Add Task Here</h2>
+            <form id="input-content">
+                <label for="task-name" class="task-label">Task:</label> <br>
+                <input type="text" id="task-name" name="task-name" placeholder="Example: Complete testing">
+                <label for="category-name" class="task-label">Category:</label> <br>
+                <input type="text" id="category-name" name="category" placeholder="Example: Assignment">
+                <button id="submit-button" type="button">Add</button>
+            </form>
+        </section>
+
+        <!-- Task List Section -->
+        <section class="main-content">
+            <h2>Tasks</h2>
+            <!-- Task list counter -->
+            <div id="task-stats">
+
+                <div class="task-counters">
+                    <p><span class="count-title">Total Tasks:</span> <span class="count-num" id="total-task">0</span> </p>
+                </div>
+
+                 <div class="task-counters">
+                    <p><span class="count-title">Completed Tasks:</span> <span class="count-num" id="checked-task">0</span> </p>
+                </div>
+
+                <div class="task-counters">
+                    <p><span class="count-title">Uncompleted Tasks:</span> <span class="count-num" id="uncheck-task">0</span>
+                </div>
+
+            </div>
+                <div id="list-empty-message">The list is currently empty. Add one to view tasks</div>
+            <!-- Task List-->
+            <ul id="list-content">
+            </ul>
+        </section>
+    </main>
+    <script src="TestItemJS1.js"></script>
+</body>
+</html>

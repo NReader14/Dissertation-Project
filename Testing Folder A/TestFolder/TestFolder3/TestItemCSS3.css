@@ -1,0 +1,272 @@
+/* 
+   CloudyTasks - Professional, Accessible CSS 
+   Adhering to strict color palette and WCAG AA standards
+*/
+
+/* Global Reset and Foundation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    background-color: #DBEAFE;
+    color: #000000;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Typography */
+h1, h2, h3, .app-name, .input-label {
+    color: #1E3A5F;
+}
+
+.main-title {
+    font-size: 2.25rem;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.tagline {
+    font-size: 1.125rem;
+    text-align: center;
+    color: #1E3A5F;
+    margin-bottom: 2.5rem;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* Navigation Styles */
+.top-navigation {
+    background-color: #FFFFFF;
+    border-bottom: 2px solid #93C5FD;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-bar {
+    max-width: 900px;
+    margin: 0 auto;
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-group {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.app-logo {
+    width: 36px;
+    height: 36px;
+}
+
+.app-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-item {
+    color: #0000EE;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-item:hover {
+    text-decoration: underline;
+}
+
+/* Content Container */
+.main-content {
+    flex: 1;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+/* Card and Panel Elements */
+.form-card, .stats-panel, .task-card {
+    background-color: #FFFFFF;
+    border: 2px solid #93C5FD;
+    border-radius: 20px;
+    padding: 1.5rem;
+    box-shadow: 0 10px 20px #60a5fa80;
+    margin-bottom: 2rem;
+}
+
+/* Task Form Controls */
+.entry-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 1rem;
+    align-items: end;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.input-label {
+    font-weight: bold;
+}
+
+.text-input {
+    padding: 0.75rem;
+    border: 2px solid #93C5FD;
+    border-radius: 10px;
+    font-size: 1rem;
+    background-color: #EFF6FF;
+}
+
+.text-input:focus {
+    outline: 2px solid #60A5FA;
+}
+
+/* Button Actions */
+.submit-button {
+    background-color: #60A5FA;
+    color: #1E3A5F;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.submit-button:hover {
+    background-color: #BAE6FD;
+}
+
+.delete-btn {
+    background-color: transparent;
+    color: #000000;
+    border: 1px solid #93C5FD;
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #EFF6FF;
+}
+
+.toggle-btn {
+    background-color: #EFF6FF;
+    color: #1E3A5F;
+    border: 1px solid #BAE6FD;
+    padding: 0.4rem 0.8rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Stats Overview */
+.stats-panel {
+    display: flex;
+    justify-content: space-around;
+    padding: 1rem;
+}
+
+.stat-box {
+    display: flex;
+    gap: 0.5rem;
+    font-weight: bold;
+}
+
+.stat-label {
+    color: #1E3A5F;
+}
+
+.stat-number {
+    color: #0000EE;
+}
+
+/* Task Item Rendering */
+.task-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.task-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.task-card.is-complete {
+    background-color: #EFF6FF;
+    border-color: #BAE6FD;
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.task-title-display {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #1E3A5F;
+}
+
+.is-complete .task-title-display {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.task-category-badge {
+    font-size: 0.875rem;
+    background-color: #BAE6FD;
+    color: #1E3A5F;
+    padding: 0.25rem 0.6rem;
+    border-radius: 6px;
+    align-self: flex-start;
+    margin-top: 0.4rem;
+}
+
+.task-controls {
+    display: flex;
+    gap: 0.5rem;
+}
+
+/* Footer Section */
+.site-footer {
+    padding: 2.5rem 1rem;
+    text-align: center;
+    background-color: #EFF6FF;
+    border-top: 1px solid #93C5FD;
+}
+
+.footer-text {
+    color: #1E3A5F;
+    font-size: 0.9rem;
+}
+
+/* Media Query for Mobile */
+@media (max-width: 650px) {
+    .entry-form {
+        grid-template-columns: 1fr;
+    }
+}
